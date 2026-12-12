@@ -1,0 +1,40 @@
+title: '[Teaching]: '
+body:
+- type: markdown
+  attributes:
+    value: This category supports collegial exchange about computing education. Share practices and general observations rather than identifiable student data, private institutional information, or restricted assessment content. Respect applicable institutional policies and intellectual property rights.
+- type: textarea
+  id: topic
+  attributes:
+    label: Teaching practice or question
+    description: Describe an instructional approach, challenge, or idea you would like colleagues to discuss.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Learning context
+    description: Describe the general learner level, delivery format, or skill being taught. Avoid identifying students.
+  validations:
+    required: false
+- type: textarea
+  id: experience
+  attributes:
+    label: What have you tried or considered?
+    description: Share your approach, observations, and trade-offs. Distinguish observations from measured outcomes.
+  validations:
+    required: false
+- type: textarea
+  id: discussion
+  attributes:
+    label: What feedback would help?
+    description: Ask a specific question or identify the type of peer input you seek.
+  validations:
+    required: false
+- type: textarea
+  id: sources
+  attributes:
+    label: Resources and attribution
+    description: Link to public, authorized resources and acknowledge others’ contributions where applicable.
+  validations:
+    required: false

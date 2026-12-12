@@ -1,0 +1,40 @@
+title: '[Show and tell]: '
+body:
+- type: markdown
+  attributes:
+    value: Share work that you own or have permission to publish. A public discussion is not a submission channel for graded work. Do not share active assignment solutions, other learners’ work, secrets, or confidential information. Follow applicable attribution, licensing, and course rules.
+- type: textarea
+  id: project
+  attributes:
+    label: What are you sharing?
+    description: Describe an original project, demonstration, or educational resource you have permission to share.
+  validations:
+    required: true
+- type: input
+  id: link
+  attributes:
+    label: Public project or resource link
+    description: Provide a public link if available. Do not link to restricted coursework.
+  validations:
+    required: false
+- type: textarea
+  id: learning
+  attributes:
+    label: What did you learn?
+    description: Describe a skill practiced, a challenge addressed, or a design decision.
+  validations:
+    required: true
+- type: textarea
+  id: feedback
+  attributes:
+    label: What feedback would you welcome?
+    description: Identify a specific aspect of your work for discussion.
+  validations:
+    required: false
+- type: textarea
+  id: credit
+  attributes:
+    label: Credits and tools
+    description: Acknowledge collaborators, sources, third-party materials, and material AI assistance as applicable.
+  validations:
+    required: false

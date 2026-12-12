@@ -1,0 +1,49 @@
+name: Environment setup blocker
+description: Report a problem with repository setup instructions, scripts, or development tools.
+title: '[Setup]: '
+body:
+- type: markdown
+  attributes:
+    value: Use this form for a repository resource, not for an individual course submission. Posts may be visible to others. Do not share grades, student records, credentials, private feedback, restricted course material, or solutions to active assessments. Use your institution’s approved private channels for personal coursework, accommodations, and account problems. For a suspected security issue, use the [security policy](https://github.com/mbenson-edu/.github/blob/main/SECURITY.md) instead.
+- type: input
+  id: resource
+  attributes:
+    label: Setup instructions or tool
+    description: Name the resource, script, or step that is not working. Include a public file path or link if available.
+  validations:
+    required: true
+- type: dropdown
+  id: environment
+  attributes:
+    label: Where are you working?
+    description: Select your environment. Choose Not sure if you do not know.
+    options:
+    - Windows
+    - macOS
+    - Linux
+    - Browser-based development environment
+    - Other
+    - Not sure
+  validations:
+    required: false
+- type: textarea
+  id: problem
+  attributes:
+    label: What is stopping you?
+    description: Describe what you tried and what happened. Include the expected result if known.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps and error text
+    description: If available, share a short sequence of steps, tool versions, and sanitized error text. Do not upload unreviewed logs.
+  validations:
+    required: false
+- type: textarea
+  id: workaround
+  attributes:
+    label: Workaround or impact
+    description: Can you continue another way, or is this step preventing further progress?
+  validations:
+    required: false

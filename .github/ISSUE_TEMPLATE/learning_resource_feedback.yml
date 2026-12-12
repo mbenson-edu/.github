@@ -1,0 +1,42 @@
+name: Learning resource feedback
+description: Help improve the clarity, accuracy, or instructional value of a shared learning resource.
+title: '[Learning resource]: '
+body:
+- type: markdown
+  attributes:
+    value: Use this form for a repository resource, not for an individual course submission. Posts may be visible to others. Do not share grades, student records, credentials, private feedback, restricted course material, or solutions to active assessments. Use your institution’s approved private channels for personal coursework, accommodations, and account problems. For a suspected security issue, use the [security policy](https://github.com/mbenson-edu/.github/blob/main/SECURITY.md) instead.
+- type: input
+  id: resource
+  attributes:
+    label: Learning resource
+    description: Identify the tutorial, exercise, example, or guide using a public link, file path, or heading.
+  validations:
+    required: true
+- type: textarea
+  id: observation
+  attributes:
+    label: What could be improved?
+    description: Describe a learning obstacle, unclear expectation, inaccurate example, or gap in the resource.
+  validations:
+    required: true
+- type: textarea
+  id: learning
+  attributes:
+    label: Effect on learning
+    description: Explain how this affects understanding or the ability to practice a skill, without identifying a learner.
+  validations:
+    required: false
+- type: textarea
+  id: recommendation
+  attributes:
+    label: Possible improvement
+    description: Suggest a change if you have one. You do not need to propose a solution.
+  validations:
+    required: false
+- type: textarea
+  id: evidence
+  attributes:
+    label: Useful context
+    description: Include a reference or a synthetic example if helpful. Do not include completed assignments, answer keys, or private assessment data.
+  validations:
+    required: false

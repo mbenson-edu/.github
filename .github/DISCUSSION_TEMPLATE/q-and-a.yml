@@ -1,0 +1,33 @@
+title: '[Question]: '
+body:
+- type: markdown
+  attributes:
+    value: Ask about a public resource or a general computing concept. This is not an official course help desk. Do not post assessed work, private student information, credentials, or restricted content. Follow your course rules for collaboration and AI assistance. Use official course support for assignment-specific or personal questions.
+- type: textarea
+  id: question
+  attributes:
+    label: What would you like to understand?
+    description: Ask a general computing or repository-use question. Focus on one concept or task.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: What are you working with?
+    description: Share a public resource, a small original example, or your current understanding.
+  validations:
+    required: false
+- type: textarea
+  id: attempt
+  attributes:
+    label: What have you tried?
+    description: Describe the approach you took or where your understanding breaks down.
+  validations:
+    required: false
+- type: textarea
+  id: goal
+  attributes:
+    label: What kind of help would be useful?
+    description: For example, a concept explanation, a hint, or a reference.
+  validations:
+    required: false

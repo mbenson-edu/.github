@@ -28,7 +28,7 @@ Add `src/`, `tests/`, `docs/`, `examples/`, or `assets/` when the content justif
 
 ## Account defaults
 
-The public `.github` repository supplies supported default community health files. Repository-local equivalents take precedence. The default private vulnerability reporting form can also be inherited where private reporting is enabled. Licenses, AI instructions, editor settings, workflows, CODEOWNERS, Dependabot configurations, and repository rules must be added or configured separately in each repository. A standard in this repository is guidance, not an automatically enforced rule in another repository.
+The public `.github` repository supplies supported default community health files. Repository-local equivalents take precedence. A valid local issue template or issue chooser configuration replaces the entire default issue template set. Discussion forms require matching categories and named pull request templates require explicit selection. See the [educational community template adoption guide](../templates/github-community-templates.md) for practical examples and setup guidance. The default private vulnerability reporting form can also be inherited where private reporting is enabled. Licenses, AI instructions, editor settings, workflows, CODEOWNERS, Dependabot configurations, and repository rules must be added or configured separately in each repository. A standard in this repository is guidance, not an automatically enforced rule in another repository.
 
 ## References
 

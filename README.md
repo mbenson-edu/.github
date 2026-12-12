@@ -33,8 +33,11 @@ My focus is computing education: effective teaching, accessible learning, practi
 - [Security policy template](docs/templates/SECURITY.md)
 - [Agent instructions for this repository](AGENTS.md)
 - [Copilot instructions for this repository](.github/copilot-instructions.md)
+- [Educational community template adoption guide](docs/templates/github-community-templates.md): working examples for student and faculty participation.
 - [Issue forms](.github/ISSUE_TEMPLATE)
-- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
+- [Discussion category forms](.github/DISCUSSION_TEMPLATE)
+- [General pull request template](.github/PULL_REQUEST_TEMPLATE.md)
+- [Named pull request templates](.github/PULL_REQUEST_TEMPLATE)
 - [Documentation and security workflows](.github/workflows)
 - [Private vulnerability report form](.github/VULNERABILITY_REPORT.yml)
 - [Dependabot configuration](.github/dependabot.yml)
@@ -42,7 +45,7 @@ My focus is computing education: effective teaching, accessible learning, practi
 
 ## Scope and inheritance
 
-GitHub can use supported community health files and issue and pull request templates from this public `.github` repository when an eligible repository has no overriding local configuration. See GitHub's [default community health files documentation](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file). The standards are my personal baseline, not institutional policy.
+GitHub can use supported community health files and issue, discussion category, and pull request templates from this public `.github` repository when an eligible repository has no overriding local configuration. See GitHub's [default community health files documentation](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file). The standards are my personal baseline, not institutional policy. Discussion forms require enabled Discussions and matching categories; named pull request templates require explicit selection. The adoption guide explains the differences and how to test them.
 
 The default private vulnerability report form also applies to eligible repositories without their own form, but private reporting must be enabled in each affected repository. Workflows, Dependabot settings, CODEOWNERS, editor settings, licenses, and AI instructions are not automatically inherited. Copy or adapt them explicitly where appropriate. A repository's own requirements and license govern that repository. These standards do not supersede course instructions, employer policies, or applicable law.
 
