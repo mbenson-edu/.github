@@ -42,6 +42,10 @@ My focus is computing education: effective teaching, accessible learning, practi
 - [Private vulnerability report form](.github/VULNERABILITY_REPORT.yml)
 - [Dependabot configuration](.github/dependabot.yml)
 - [Code ownership](.github/CODEOWNERS)
+- [Changelog](.github/CHANGELOG.md) and [reusable changelog template](docs/templates/CHANGELOG.md)
+- [Licensing decision questionnaire](docs/templates/licensing-decision-questionnaire.md)
+- [CI architecture and local validation](.github/ci/README.md)
+- [Path-specific Copilot instructions](.github/instructions)
 
 ## Scope and inheritance
 
@@ -51,23 +55,21 @@ The default private vulnerability report form also applies to eligible repositor
 
 ## Quality assurance
 
-The workflows lint Markdown and check local links on pushes and pull requests. External link checking runs on a schedule or by manual request. Passing these checks is not proof of accessibility, technical accuracy, or instructional effectiveness; human review remains necessary.
+The [CI guide](.github/ci/README.md) explains the repository's configuration-driven validation, regression tests, syntax-only documentation command checks, Markdown linting, and separate offline internal and scheduled external link checks. Link coverage includes tracked Markdown, HTML and text in GitHub YAML forms. The shell checks cover Bash and PowerShell without executing extracted examples. Workflows also validate selected safety rules and run actionlint.
 
-To lint locally with Node.js installed, run:
+From the repository root, with Git and Python 3.12 installed, run:
 
-```sh
-npx --yes markdownlint-cli2 "**/*.md" ".github/**/*.md"
+```bash
+python -m pip install -r .github/ci/requirements.txt
+python .github/ci/check_repository.py
+python -m unittest discover -s .github/ci -p 'test_*.py' -v
 ```
 
-For local link checks, install [Lychee](https://lychee.cli.rs/) and run:
-
-```sh
-lychee --offline --hidden --no-progress './**/*.md'
-```
+See the CI guide for additional tools, commands, and validation boundaries. Passing checks supports review; it does not establish accessibility compliance, technical accuracy, instructional effectiveness or security. Verify hosted workflow results before making their statuses required.
 
 ## Security and privacy assurance
 
-The security workflows review introduced dependencies on pull requests to `main` and evaluate repository practices with OpenSSF Scorecard on pushes to `main` and weekly. Scorecard results are retained as workflow artifacts for review rather than directly published to its API. Dependabot checks GitHub Actions versions weekly. Security checks are not proof of security or compliance. Enable and verify the applicable account and repository settings described in the [security standard](docs/standards/security.md), including private vulnerability reporting, dependency graph, alerts, secret scanning, push protection, and default-branch rules.
+The security workflows review introduced dependencies on pull requests to `main` and evaluate repository practices with OpenSSF Scorecard on pushes to `main` and weekly. Scorecard results are retained as workflow artifacts for review rather than directly published to its API. Dependabot checks GitHub Actions and Python CI dependency versions weekly. Security checks are not proof of security or compliance. Enable and verify the applicable account and repository settings described in the [security standard](docs/standards/security.md), including private vulnerability reporting, dependency graph, alerts, secret scanning, push protection, and default-branch rules.
 
 ## License and attribution
 

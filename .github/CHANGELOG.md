@@ -1,100 +1,24 @@
-
-<!-- markdownlint-disable MD024 -->
 # Changelog
 
-All notable changes to this repository are documented in this file.
+Notable changes to this repository are recorded here using the categories described by [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Changes remain unreleased until an actual versioned release is created. See the [reusable changelog template](../docs/templates/CHANGELOG.md) for a starting point for other repositories.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and version numbers follow [Semantic Versioning](https://semver.org/).
-
-<!--
-List releases in reverse chronological order, with the newest first.
-
-Use ISO 8601 dates: YYYY-MM-DD.
-
-Group changes under the applicable headings:
-- Added: New content, features, resources, or capabilities
-- Changed: Changes to existing content, behavior, or requirements
-- Deprecated: Content or functionality scheduled for removal
-- Removed: Removed content, functionality, or requirements
-- Fixed: Corrections to errors, defects, links, or instructions
-- Security: Changes that address security or privacy concerns
-
-ENTRY FORMAT
-
-- **Scope:** Concise description of the change. **Impact:** Who or what is
-  affected. **Action required:** Required action or "None." ([#issue-number])
-
-Fields:
-- Scope: Course component, module, assignment, file, platform, or tool affected
-- Change: A concise, user-focused description of what changed
-- Impact: Effect on students, faculty, maintainers, workflows, or compatibility
-- Action required: Steps users must take; use "None" when no action is needed
-- Reference: Optional link to the related issue, pull request, or decision record
-
-Example:
-- **Module Two assignment:** Corrected the expected output in the Part A
-  example. **Impact:** Documentation only; assignment requirements are
-  unchanged. **Action required:** None. ([#123])
--->
-
-## [Unreleased]
+## Unreleased
 
 ### Added
 
-* **[Scope]:** [Describe the new content or capability.] **Impact:** [Describe
-  who or what is affected.] **Action required:** [None or required action.]
-  ([#issue-number])
+- **Community standards:** Established contribution, support, conduct, security, accessibility and professional standards for personal educational repositories. **Impact:** Contributors have a consistent reference. **Action required:** Review the applicable standards before contributing. ([5840e71](https://github.com/mbenson-edu/.github/commit/5840e71))
+- **Accessibility:** Added a public accessibility statement and reporting form. **Impact:** Users can report barriers using a structured form. **Action required:** Use private channels for sensitive matters. ([408627b](https://github.com/mbenson-edu/.github/commit/408627b))
+- **Educational community templates:** Added learner and educator issue, discussion and PR templates and an adoption guide. **Impact:** Maintainers can adapt them to their own educational context. **Action required:** Configure and test destination settings before adoption. ([5423d2b](https://github.com/mbenson-edu/.github/commit/5423d2b))
+- **Quality assurance:** Added repository policy checks, syntax-only Bash and PowerShell validation, centralized link checks and CI regression tests. **Impact:** Documentation and automation changes receive additional validation. **Action required:** Install the CI dependencies for local checks and verify hosted workflows before requiring their statuses.
+- **AI and adoption guidance:** Added path-specific Copilot instructions, template directory guides and a licensing questionnaire. **Impact:** Educators and agents have more targeted guidance. **Action required:** Adapt the examples to local needs and verify reuse rights.
 
 ### Changed
 
-* **[Scope]:** [Describe what changed.] **Impact:** [Describe the effect.]
-  **Action required:** [None or required action.] ([#issue-number])
-
-### Deprecated
-
-* **[Scope]:** [Describe what will be removed or replaced and when.]
-  **Impact:** [Describe the effect.] **Action required:** [Describe how to
-  prepare.] ([#issue-number])
-
-### Removed
-
-* **[Scope]:** [Describe what was removed.] **Impact:** [Describe the effect.]
-  **Action required:** [None or required action.] ([#issue-number])
-
-### Fixed
-
-* **[Scope]:** [Describe the correction.] **Impact:** [Describe the effect.]
-  **Action required:** [None or required action.] ([#issue-number])
+- **Code ownership:** Clarified repository-specific ownership and independent review limitations. **Impact:** Solo maintenance does not imply independent approval. **Action required:** None. ([427e19a](https://github.com/mbenson-edu/.github/commit/427e19a))
+- **Link checks:** Split internal and external link validation into dedicated workflows. **Impact:** Separate schedules, reports and status checks replace the combined workflow. **Action required:** Retire the old workflow when the replacements are verified and update any required check names.
+- **Changelog:** Replaced sample entries in the live changelog with actual history and the current unreleased changes. **Impact:** Readers can distinguish changes from template examples. **Action required:** Record future notable changes here.
 
 ### Security
 
-* **[Scope]:** [Describe the security or privacy improvement without exposing
-  sensitive details.] **Impact:** [Describe the effect.] **Action required:**
-  [None or required action.] ([#issue-number])
-
-## [X.Y.Z] - YYYY-MM-DD
-
-### Added
-
-* **[Scope]:** [Describe the notable addition.] **Impact:** [Describe the
-  effect.] **Action required:** [None or required action.] ([#issue-number])
-
-### Changed
-
-* **[Scope]:** [Describe the notable change.] **Impact:** [Describe the
-  effect.] **Action required:** [None or required action.] ([#issue-number])
-
-### Fixed
-
-* **[Scope]:** [Describe the notable correction.] **Impact:** [Describe the
-  effect.] **Action required:** [None or required action.] ([#issue-number])
-
-<!-- Use this format if a release must be withdrawn:
-
-## [X.Y.Z] - YYYY-MM-DD [YANKED]
-
-Explain why the release was withdrawn and identify the replacement version.
-
-[Unreleased]: https://github.com/OWNER/REPOSITORY/compare/vX.Y.Z...HEAD
-[X.Y.Z]: https://github.com/OWNER/REPOSITORY/releases/tag/vX.Y.Z
--->
+- **Security and privacy:** Added private reporting guidance, dependency review, Dependabot, Scorecard and secure contribution standards. **Impact:** More explicit controls and reporting routes. **Action required:** Enable and verify applicable GitHub settings. ([fa801dd](https://github.com/mbenson-edu/.github/commit/fa801dd))
+- **CI dependencies:** Extended Dependabot to the Python parser dependencies and pinned the new workflow actions. **Impact:** Dependency updates can be reviewed alongside automation changes. **Action required:** Review and test dependency changes before merging.

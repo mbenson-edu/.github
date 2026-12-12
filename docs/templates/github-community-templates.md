@@ -21,6 +21,14 @@ These working examples illustrate how a school, department, teaching community, 
 
 Use an issue for a trackable problem or proposed improvement, a discussion for conversation, and a PR for reviewing a proposed change to files. Do not require students to publish assessed work or use a public channel for confidential assistance.
 
+## Directory guides
+
+- [Issue forms](community/issues.md)
+- [Discussion category forms](community/discussions.md)
+- [Pull request templates](community/pull-requests.md)
+
+The guides are stored outside active GitHub template directories so documentation is not accidentally interpreted as a selectable template body.
+
 ## Issue forms
 
 The [issue templates directory](../../.github/ISSUE_TEMPLATE) contains YAML forms that can be deployed as defaults. These examples use small required field sets, optional technical context, and no preassigned labels, teams, or project metadata. The existing issue chooser permits blank issues so unexpected requests are not excluded; an adopting organization can change that choice after considering accessibility and support alternatives.

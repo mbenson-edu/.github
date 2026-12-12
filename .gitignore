@@ -46,3 +46,7 @@ _site/
 lychee/
 *.log
 results.sarif
+
+# Local CI reports and temporary form-link inputs
+.ci-reports/
+link-form-*.md

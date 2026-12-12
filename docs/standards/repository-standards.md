@@ -16,6 +16,16 @@ A professional repository makes its purpose, ownership, usage, and maintenance s
 
 Add `src/`, `tests/`, `docs/`, `examples/`, or `assets/` when the content justifies them. Use descriptive lowercase folder names and conventional GitHub filenames. Avoid empty directory trees and unnecessary boilerplate. Use `CITATION.cff` for substantive reusable educational or software projects when a formal citation is useful; verify author, title, and version metadata.
 
+## Practice classification
+
+| Level | Meaning | Examples |
+| --- | --- | --- |
+| Required baseline | Necessary for responsible public publication under these personal standards | Clear purpose, explicit rights and licensing, privacy and secrets protection, applicable community health guidance |
+| Recommended | Generally beneficial; adapt to the repository's scope | Automated Markdown and link checks, meaningful changelog, structured contribution templates, dependency updates when dependencies exist |
+| Conditional | Adopt when justified by risk, collaboration or content | CODEOWNERS, mandatory independent reviews, CodeQL, Scorecard, schema validation, command syntax checks and cross-platform matrices |
+
+These classifications guide professional judgment rather than establish a universal checklist. The [CI policy](../../.github/ci/core-policy.json) specifies required files for this repository alone; adjust it deliberately when adopting the approach elsewhere.
+
 ## Repository settings
 
 - Choose public or private visibility deliberately; review the entire history before making a private repository public.

@@ -1,0 +1,17 @@
+# Use Lychee v0.24.2. Internal and external runs share these defaults.
+hidden = true
+include_fragments = "anchor-only"
+include_verbatim = false
+include_mail = false
+no_progress = true
+max_retries = 2
+retry_wait_time = 2
+timeout = 20
+max_concurrency = 8
+host_concurrency = 2
+exclude_all_private = true
+insecure = false
+accept_timeouts = false
+accept = ["200..=299"]
+# Add only narrow, documented exceptions after manual review.
+exclude = []

@@ -15,4 +15,6 @@ This repository defines professional practices for a teaching-focused computing 
 - Validate Markdown, links, and YAML as applicable; report checks not run.
 - Do not invent facts about the maintainer, students, institutions, or projects.
 
+Consult the [path-specific instructions](instructions) for automation, community forms, documentation and educational content; read relevant files explicitly if the client does not load them. Follow the [CI guide](ci/README.md), preserve syntax-only checking, and test changed validators using isolated fixtures. Do not confuse local validation with hosted execution or actual form rendering.
+
 When reviewing changes, explain the impact, suggest actionable fixes, and preserve human control over professional, educational, and security decisions.

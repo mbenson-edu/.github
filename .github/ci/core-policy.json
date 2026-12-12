@@ -1,0 +1,33 @@
+{
+  "required_files": [
+    "ACCESSIBILITY.md",
+    "AGENTS.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "SUPPORT.md",
+    ".editorconfig",
+    ".gitignore",
+    ".markdownlint.yml",
+    ".github/CHANGELOG.md",
+    ".github/ISSUE_TEMPLATE/config.yml",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    ".github/VULNERABILITY_REPORT.yml",
+    ".github/copilot-instructions.md",
+    ".github/ci/README.md",
+    ".github/ci/check_repository.py",
+    ".github/ci/check_readme_commands.py",
+    ".github/ci/check_links.py",
+    ".github/ci/core-policy.json",
+    ".github/ci/lychee.toml",
+    ".github/ci/requirements.txt",
+    ".github/ci/test_ci.py",
+    ".github/workflows/tests.yml",
+    ".github/workflows/readme-commands.yml",
+    ".github/workflows/internal-links.yml",
+    ".github/workflows/external-links.yml",
+    ".github/workflows/markdown-lint.yml"
+  ]
+}

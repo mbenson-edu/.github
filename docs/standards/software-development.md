@@ -24,6 +24,12 @@ Iterate as new information becomes available. For instructional work, use concep
 
 Apply the [security standard](security.md) and [privacy standard](privacy.md) throughout the lifecycle. Match security testing to risk and learner readiness; verify dependency changes and AI-generated code before acceptance.
 
+## Continuous integration and delivery
+
+Use automated checks to provide repeatable feedback before merging. Separate configuration from implementation, document tool versions and test the automation itself. Use small deterministic fixtures, test negative cases and propagate failures without weakening coverage. Distinguish offline checks from network-dependent checks. Run deployment or privileged operations only when justified and explicitly configured. A documentation-only repository does not require a deployment pipeline.
+
+The [CI implementation](../../.github/ci/README.md) demonstrates these practices with repository policy validation, syntax-only examples, link checks and regression tests. Review dependencies, workflow permissions and action pins as part of change review.
+
 ## Definition of done
 
 A change is ready when its requirements are addressed, relevant checks pass, documentation is updated, sources and material AI assistance are acknowledged, and remaining risks or untested behavior are documented. A green CI run alone is not evidence that all requirements or security concerns are satisfied.

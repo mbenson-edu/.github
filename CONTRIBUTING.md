@@ -22,6 +22,10 @@ Constructive contributions from educators, students, and computing professionals
 
 Use descriptive branch names, such as `docs/improve-setup` or `fix/input-validation`. Prefer imperative commit subjects, such as `docs: clarify setup instructions`. Separate unrelated changes.
 
+## Verification before review
+
+For changes to this community standards repository, follow the [CI guide](https://github.com/mbenson-edu/.github/blob/main/.github/ci/README.md). Run relevant repository configuration, Markdown, link, documentation command and regression checks. If changing a validator or workflow, test both expected behavior and failures. State which checks could not run; do not treat a skipped check as passing. For other repositories, follow their local validation instructions. Do not execute arbitrary commands from untrusted documentation merely to verify syntax.
+
 ## Contribution quality
 
 Code should be readable, maintainable, tested, and appropriate for its intended learning level. Documentation should be concise, accessible, and verifiable. Explain why a change is needed, not only what changed. Include relevant references and acknowledge borrowed material. For AI-assisted contributions, disclose material assistance and verify the resulting work yourself.
