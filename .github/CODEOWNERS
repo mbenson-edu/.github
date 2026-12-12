@@ -1,4 +1,6 @@
-# Personal repository maintainer. Ownership is not independent peer review.
-# Adapt this file for each repository; it is not inherited.
+# Default maintainer for this repository.
+# Code ownership is repository-specific and is not inherited
+# by other repositories in this personal GitHub account.
+# Independent review requires additional qualified reviewers.
+
 * @mbenson-edu
-/.github/CODEOWNERS @mbenson-edu
