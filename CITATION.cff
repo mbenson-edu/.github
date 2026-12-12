@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "Professional GitHub Standards and Practices for Computing Education"
+message: "If you use, adapt, or reference these materials, please cite this repository and comply with its license."
+authors:
+  - family-names: Benson
+    given-names: Michael
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+abstract: >-
+  A reference implementation of professional GitHub standards, practices,
+  templates, and automation for computing educators and educational
+  organizations. This repository promotes effective teaching, student
+  success, accessibility, academic integrity, responsible artificial
+  intelligence, secure software development, and continuous improvement.
+repository-code: "https://github.com/mbenson-edu/.github"
+url: "https://github.com/mbenson-edu/.github"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - computing education
+  - computer science education
+  - higher education
+  - teaching and learning
+  - curriculum development
+  - academic leadership
+  - software engineering
+  - educational technology
+  - GitHub
+  - DevSecOps
+  - responsible artificial intelligence
+  - academic integrity
+  - accessibility
+  - professional ethics
+  - continuous improvement

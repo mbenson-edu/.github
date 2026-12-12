@@ -76,3 +76,11 @@ The security workflows review introduced dependencies on pull requests to `main`
 Unless otherwise indicated, original materials in this repository are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Noncommercial educational reuse is encouraged. Credit the original source, identify changes, and license shared adaptations under the same or a compatible license. See [LICENSE](LICENSE) and the [licensing standard](docs/standards/licensing.md).
 
 This is a personal professional repository. References to institutions, products, or standards do not imply endorsement or institutional ownership.
+
+## Citation
+
+If you use, adapt, or reference these materials in educational resources, professional development, presentations, publications, or other projects, please cite this repository.
+
+Use GitHub's **Cite this repository** feature or the citation metadata provided in [CITATION.cff](CITATION.cff).
+
+Citation supports academic integrity, professional attribution, and recognition of intellectual contributions. Users must also comply with the attribution and other requirements of the applicable [license](LICENSE).

@@ -1,0 +1,57 @@
+# Citation File Format (CFF) template
+# Replace placeholders and remove unused optional fields.
+# Schema: https://github.com/citation-file-format/citation-file-format/blob/main/schema-guide.md
+
+cff-version: 1.2.0
+title: "[Repository or project title]"
+message: "If you use, adapt, or reference these materials, please cite this repository and comply with its license."
+
+authors:
+  - family-names: Benson
+    given-names: Michael
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+  # Add additional authors as appropriate.
+
+abstract: >-
+  [Briefly describe the project's purpose, intended audience, educational
+  objectives, scope, and professional or technical contributions.]
+
+# Use "software" for software projects or "dataset" for datasets.
+# Omit for other repository types; CFF defaults to software.
+# type: software
+
+repository-code: "https://github.com/mbenson-edu/REPOSITORY"
+url: "https://github.com/mbenson-edu/REPOSITORY"
+
+# Uncomment when publishing a versioned release.
+# version: "1.0.0"
+# date-released: "YYYY-MM-DD"
+
+# Uncomment if a DOI has been registered.
+# doi: "10.XXXX/XXXXX"
+
+# Verify that the SPDX license identifier matches the repository's LICENSE file.
+license: CC-BY-NC-SA-4.0
+
+# Retain only keywords relevant to the repository.
+keywords:
+  - computing education
+  - computer science education
+  - higher education
+  - teaching and learning
+  - curriculum development
+  - instructional design
+  - student success
+  - academic leadership
+  - software engineering
+  - educational technology
+  - GitHub
+  - DevSecOps
+  - artificial intelligence
+  - responsible artificial intelligence
+  - academic integrity
+  - accessibility
+  - cybersecurity
+  - data privacy
+  - professional ethics
+  - continuous improvement
