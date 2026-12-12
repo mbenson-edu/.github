@@ -16,7 +16,11 @@ This repository contains personal community health files, professional standards
 
 ## Repository conventions
 
-Use GitHub Flavored Markdown, descriptive headings, meaningful link text, UTF-8, LF line endings, and a final newline. Follow `.editorconfig` and `.markdownlint.yml`. Use clear issue forms and least-privilege workflows. Avoid duplicate guidance; link to canonical standards where appropriate. Use absolute canonical links in inherited community health documents.
+Use GitHub Flavored Markdown, descriptive headings, meaningful link text, UTF-8, LF line endings, and a final newline. Follow `.editorconfig` and `.markdownlint.yml`. Use clear issue forms and least-privilege workflows. Avoid duplicate guidance; link to canonical standards where appropriate. Use absolute canonical links in inherited community health documents. Use one physical line per prose paragraph or list item; let the renderer wrap text.
+
+## Accessibility
+
+Follow `ACCESSIBILITY.md` and `docs/standards/accessibility.md` for all relevant changes. Apply accessible Markdown, meaningful alternative text, readable instructional examples, and keyboard-friendly interfaces where applicable. Review AI-generated content for barriers, preserve existing accessibility features, and document unverified checks or limitations. Never claim WCAG conformance without supporting evidence.
 
 ## Education and AI
 

@@ -10,6 +10,7 @@ These repositories contain personal professional projects, educational resources
 | Report a reproducible defect | Open a bug report in the affected repository. |
 | Suggest an improvement | Open a feature or documentation issue. |
 | Ask a general project question | Use Discussions if enabled, or request guidance in an issue. |
+| Report an accessibility barrier | Use the accessibility issue form in the affected repository, if available, or follow the [accessibility statement](https://github.com/mbenson-edu/.github/blob/main/ACCESSIBILITY.md). |
 | Report a security concern | Follow the [security policy](https://github.com/mbenson-edu/.github/blob/main/SECURITY.md). |
 | Request permission beyond the license | Use an available private maintainer contact. |
 | Seek help with graded coursework | Use your instructor or institution's academic support services. |

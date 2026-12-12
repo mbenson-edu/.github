@@ -6,6 +6,7 @@ My focus is computing education: effective teaching, accessible learning, practi
 
 ## Community health
 
+- [Accessibility statement](ACCESSIBILITY.md): accessibility goals, limitations, and barrier reporting.
 - [Code of conduct](CODE_OF_CONDUCT.md): expectations for participation.
 - [Contributing](CONTRIBUTING.md): how to propose and review changes.
 - [Security](SECURITY.md): responsible vulnerability reporting.
@@ -15,7 +16,7 @@ My focus is computing education: effective teaching, accessible learning, practi
 
 | Standard | Focus |
 | --- | --- |
-| [Accessibility](docs/standards/accessibility.md) | Inclusive, usable learning materials |
+| [Accessibility standard](docs/standards/accessibility.md) | Inclusive, usable learning materials |
 | [Academic integrity](docs/standards/academic-integrity.md) | Honest work, attribution, and student privacy |
 | [Responsible AI](docs/standards/responsible-ai.md) | Human oversight and learning-centered assistance |
 | [Documentation](docs/standards/documentation.md) | Clear, accurate, maintainable communication |

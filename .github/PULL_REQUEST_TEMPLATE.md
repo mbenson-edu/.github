@@ -16,7 +16,8 @@
 
 - [ ] The change is focused and follows the repository's requirements.
 - [ ] Relevant tests and documentation checks were run, or limitations are explained.
-- [ ] Documentation and examples are accurate and accessible.
+- [ ] Documentation and examples are accurate.
+- [ ] Applicable accessibility checks were performed, or limitations and remaining barriers are documented.
 - [ ] No credentials, private information, or restricted course materials are included.
 - [ ] Sources, third-party material, and material AI assistance are disclosed as applicable.
 - [ ] I have the right to contribute this work under the applicable license.

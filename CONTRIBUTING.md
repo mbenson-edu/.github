@@ -26,6 +26,8 @@ Use descriptive branch names, such as `docs/improve-setup` or `fix/input-validat
 
 Code should be readable, maintainable, tested, and appropriate for its intended learning level. Documentation should be concise, accessible, and verifiable. Explain why a change is needed, not only what changed. Include relevant references and acknowledge borrowed material. For AI-assisted contributions, disclose material assistance and verify the resulting work yourself.
 
+Follow the [accessibility standard](https://github.com/mbenson-edu/.github/blob/main/docs/standards/accessibility.md) for changes to documentation, educational resources, and user-facing software. Review the accessibility impact of each change, perform applicable manual and automated checks, and describe any untested areas or known barriers in the pull request. See the [accessibility statement](https://github.com/mbenson-edu/.github/blob/main/ACCESSIBILITY.md) for reporting barriers.
+
 Do not include credentials, private student data, restricted assessment materials, or proprietary institutional content. Use synthetic examples. Follow the [professional standards](https://github.com/mbenson-edu/.github/tree/main/docs/standards) for details.
 
 ## Licensing and review

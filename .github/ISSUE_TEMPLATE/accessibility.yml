@@ -1,0 +1,43 @@
+name: Accessibility barrier
+description: Report a barrier to accessing educational resources, documentation, or software.
+title: '[Accessibility]: '
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Thank you for helping improve accessibility. Issues are public. Do not include disability or medical information, student records, credentials, or restricted course content. A diagnosis is not required. For sensitive reports or alternatives to public reporting, see the [accessibility statement](https://github.com/mbenson-edu/.github/blob/main/ACCESSIBILITY.md).
+  - type: input
+    id: location
+    attributes:
+      label: Affected resource
+      description: Identify the page, file, feature, or activity where the barrier occurs.
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: Barrier and impact
+      description: Describe what you encountered and what it prevents or makes difficult.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected access or behavior
+      description: Describe what you expected to be able to do or access.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Steps and technical context (optional)
+      description: Include relevant steps, browser, device, or assistive technology details if comfortable sharing them. Use only sanitized examples.
+    validations:
+      required: false
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Suggested improvement or alternative (optional)
+      description: If known, suggest a change or an accessible alternative. You do not need to propose a fix to report a barrier.
+    validations:
+      required: false

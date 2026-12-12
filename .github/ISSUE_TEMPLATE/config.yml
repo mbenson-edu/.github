@@ -3,6 +3,9 @@ contact_links:
   - name: Project support and coursework questions
     url: https://github.com/mbenson-edu/.github/blob/main/SUPPORT.md
     about: Find the appropriate support channel before posting.
+  - name: Accessibility guidance and private reporting
+    url: https://github.com/mbenson-edu/.github/blob/main/ACCESSIBILITY.md
+    about: Find accessibility reporting options, including alternatives to public issues.
   - name: Security vulnerability reporting
     url: https://github.com/mbenson-edu/.github/blob/main/SECURITY.md
     about: Report sensitive security concerns privately, not in public issues.

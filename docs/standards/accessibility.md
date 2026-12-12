@@ -1,6 +1,6 @@
 # Accessibility
 
-Accessible design supports learners with diverse abilities, devices, bandwidth, prior experiences, and learning environments. Accessibility is part of quality, not a separate task performed only after development.
+Accessible design supports learners with diverse abilities, devices, bandwidth, prior experiences, and learning environments. Accessibility is part of quality, not a separate task performed only after development. See the [public accessibility statement](../../ACCESSIBILITY.md) for the scope, commitment, limitations, and reporting process.
 
 ## Baseline
 
@@ -20,7 +20,7 @@ Use [WCAG 2.2](https://www.w3.org/TR/WCAG22/) Level AA as the target for web con
 
 Before publishing, inspect heading structure, link purpose, alternative text, keyboard navigation, focus, contrast, and zoom behavior where applicable. Use automated accessibility tools for screening and manual testing for issues that automation cannot detect. Record known limitations and remediation plans.
 
-Invite reports of accessibility barriers through the repository's documentation issue form. Do not request disability or medical information in public issues.
+Invite reports through the affected repository's accessibility issue form when available, or another reporting channel described in the [public accessibility statement](../../ACCESSIBILITY.md). Do not request disability or medical information in public issues. A proposed fix is not required to report a barrier.
 
 ## References
 
