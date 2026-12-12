@@ -22,11 +22,13 @@ Add `src/`, `tests/`, `docs/`, `examples/`, or `assets/` when the content justif
 - Use multifactor authentication and least-privilege access. Enable private vulnerability reporting on public repositories where appropriate.
 - Protect the default branch with applicable rulesets or branch protection; require passing checks once they are established. For solo projects, avoid review requirements that make maintenance impossible without another reviewer.
 - Restrict workflow permissions, pin actions to verified full commit SHAs, and enable dependency and secret scanning features where supported.
+- Enable the dependency graph, Dependabot alerts and security updates, secret scanning, and push protection where available. Configure private reporting and verify notification settings. Use appropriate dependency review and static analysis for the project.
+- Use CODEOWNERS to identify actual review responsibilities where useful. In a solo repository, ownership does not constitute independent review.
 - Enable Issues or Discussions only if they serve a clear purpose. Archive inactive repositories rather than implying ongoing maintenance.
 
 ## Account defaults
 
-The public `.github` repository supplies supported default community health files. Repository-local equivalents take precedence. Licenses, AI instructions, editor settings, and workflows must be added or referenced separately in each repository. A standard in this repository is guidance, not an automatically enforced rule in another repository.
+The public `.github` repository supplies supported default community health files. Repository-local equivalents take precedence. The default private vulnerability reporting form can also be inherited where private reporting is enabled. Licenses, AI instructions, editor settings, workflows, CODEOWNERS, Dependabot configurations, and repository rules must be added or configured separately in each repository. A standard in this repository is guidance, not an automatically enforced rule in another repository.
 
 ## References
 
@@ -34,3 +36,5 @@ The public `.github` repository supplies supported default community health file
 - [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use)
 - [Documentation](documentation.md)
 - [Software development](software-development.md)
+- [Security standard](security.md)
+- [Privacy standard](privacy.md)

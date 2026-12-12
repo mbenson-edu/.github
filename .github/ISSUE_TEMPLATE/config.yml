@@ -8,4 +8,4 @@ contact_links:
     about: Find accessibility reporting options, including alternatives to public issues.
   - name: Security vulnerability reporting
     url: https://github.com/mbenson-edu/.github/blob/main/SECURITY.md
-    about: Report sensitive security concerns privately, not in public issues.
+    about: Use the affected repository's private vulnerability report when enabled; never post sensitive details publicly.

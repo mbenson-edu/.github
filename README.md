@@ -23,22 +23,28 @@ My focus is computing education: effective teaching, accessible learning, practi
 | [Repository standards](docs/standards/repository-standards.md) | Consistent project organization and governance |
 | [Software development](docs/standards/software-development.md) | Incremental development, testing, and security |
 | [Licensing](docs/standards/licensing.md) | Ethical reuse and intellectual property |
+| [Security](docs/standards/security.md) | Secure development, automation, and disclosure |
+| [Privacy](docs/standards/privacy.md) | Data minimization and student information protection |
 
 ## Reusable resources
 
 - [README template](docs/templates/README.md)
 - [AI agent instructions template](docs/templates/AGENTS.md)
+- [Security policy template](docs/templates/SECURITY.md)
 - [Agent instructions for this repository](AGENTS.md)
 - [Copilot instructions for this repository](.github/copilot-instructions.md)
 - [Issue forms](.github/ISSUE_TEMPLATE)
 - [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
-- [Documentation quality workflows](.github/workflows)
+- [Documentation and security workflows](.github/workflows)
+- [Private vulnerability report form](.github/VULNERABILITY_REPORT.yml)
+- [Dependabot configuration](.github/dependabot.yml)
+- [Code ownership](.github/CODEOWNERS)
 
 ## Scope and inheritance
 
 GitHub can use supported community health files and issue and pull request templates from this public `.github` repository when an eligible repository has no overriding local configuration. See GitHub's [default community health files documentation](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file). The standards are my personal baseline, not institutional policy.
 
-Workflows, editor settings, licenses, and AI instructions are not automatically inherited. Copy or adapt them explicitly where appropriate. A repository's own requirements and license govern that repository. These standards do not supersede course instructions, employer policies, or applicable law.
+The default private vulnerability report form also applies to eligible repositories without their own form, but private reporting must be enabled in each affected repository. Workflows, Dependabot settings, CODEOWNERS, editor settings, licenses, and AI instructions are not automatically inherited. Copy or adapt them explicitly where appropriate. A repository's own requirements and license govern that repository. These standards do not supersede course instructions, employer policies, or applicable law.
 
 ## Quality assurance
 
@@ -55,6 +61,10 @@ For local link checks, install [Lychee](https://lychee.cli.rs/) and run:
 ```sh
 lychee --offline --hidden --no-progress './**/*.md'
 ```
+
+## Security and privacy assurance
+
+The security workflows review introduced dependencies on pull requests to `main` and evaluate repository practices with OpenSSF Scorecard on pushes to `main` and weekly. Scorecard results are retained as workflow artifacts for review rather than directly published to its API. Dependabot checks GitHub Actions versions weekly. Security checks are not proof of security or compliance. Enable and verify the applicable account and repository settings described in the [security standard](docs/standards/security.md), including private vulnerability reporting, dependency graph, alerts, secret scanning, push protection, and default-branch rules.
 
 ## License and attribution
 

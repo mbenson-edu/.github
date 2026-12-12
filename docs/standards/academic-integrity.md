@@ -12,7 +12,7 @@ Computing education develops the ability to reason, design, implement, test, and
 
 ## Expectations for educators and contributors
 
-Create examples that teach a concept without exposing restricted answer keys. Use synthetic data and independently authored examples. Do not publish student work, course submissions, grades, or institutional materials without appropriate rights, authorization, and privacy review. Public availability does not establish permission to reuse a work.
+Create examples that teach a concept without exposing restricted answer keys. Use synthetic data and independently authored examples. Do not publish student work, course submissions, grades, or institutional materials without appropriate rights, authorization, and privacy review. Public availability does not establish permission to reuse a work. Use approved systems for protected educational records; a personal private repository is not automatically an approved storage location. Review Git history, notebook output, screenshots, and metadata for student-identifiable information before sharing. Follow the [privacy standard](privacy.md) and report suspected exposure privately under the [security policy](../../SECURITY.md).
 
 Distinguish original contributions from collaborative or institutional work. Report educational outcomes accurately, with appropriate context and limitations. Do not claim that an AI detector alone proves misconduct; refer course concerns to the institution's established process.
 

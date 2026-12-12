@@ -16,7 +16,7 @@ Constructive contributions from educators, students, and computing professionals
 2. Create a focused branch from the current default branch.
 3. Make the smallest coherent change that addresses the problem.
 4. Run the relevant tests, linting, and documentation checks.
-5. Review the diff for accuracy, privacy, accessibility, and licensing.
+5. Review the diff for accuracy, security, privacy, accessibility, and licensing.
 6. Commit with a clear message and open a pull request describing the change, rationale, verification, and any remaining limitations.
 7. Respond to review comments and update the change as needed.
 
@@ -29,6 +29,10 @@ Code should be readable, maintainable, tested, and appropriate for its intended 
 Follow the [accessibility standard](https://github.com/mbenson-edu/.github/blob/main/docs/standards/accessibility.md) for changes to documentation, educational resources, and user-facing software. Review the accessibility impact of each change, perform applicable manual and automated checks, and describe any untested areas or known barriers in the pull request. See the [accessibility statement](https://github.com/mbenson-edu/.github/blob/main/ACCESSIBILITY.md) for reporting barriers.
 
 Do not include credentials, private student data, restricted assessment materials, or proprietary institutional content. Use synthetic examples. Follow the [professional standards](https://github.com/mbenson-edu/.github/tree/main/docs/standards) for details.
+
+## Security and privacy
+
+Follow the [security standard](https://github.com/mbenson-edu/.github/blob/main/docs/standards/security.md) and [privacy standard](https://github.com/mbenson-edu/.github/blob/main/docs/standards/privacy.md). Verify new dependencies and their licenses, use least privilege, review AI-generated code for security defects, and test relevant failure cases. Never include sensitive data in public contributions. Report vulnerabilities privately using the [security policy](https://github.com/mbenson-edu/.github/blob/main/SECURITY.md), not a public issue or pull request.
 
 ## Licensing and review
 

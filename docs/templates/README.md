@@ -39,6 +39,10 @@ Copy the example below to a new repository's root `README.md`. Replace every bra
 
 [Explain how users can ask questions or propose changes.]
 
+## Security and privacy
+
+[Link to the applicable security policy and private reporting channel. Describe any project-specific data handling requirements and security limitations.]
+
 ## Sources and acknowledgments
 
 [Credit original sources, collaborators, and material AI assistance.]

@@ -4,8 +4,11 @@ title: '[Bug]: '
 body:
 - type: markdown
   attributes:
-    value: Do not include credentials, student records, private course content, or active assignment solutions.
-      Use sanitized or synthetic examples. For security vulnerabilities, follow the security policy instead.
+    value: >-
+      This is a public issue. Do not include credentials, student records, private course content,
+      active assignment solutions, or vulnerability details. Use sanitized or synthetic examples.
+      For security or privacy concerns, follow the [security policy](https://github.com/mbenson-edu/.github/blob/main/SECURITY.md)
+      and report privately instead.
 - type: textarea
   id: summary
   attributes:
@@ -53,5 +56,5 @@ body:
   attributes:
     label: Before submitting
     options:
-    - label: I searched existing issues and removed sensitive or restricted information.
+    - label: I searched existing issues and confirmed that this is not a sensitive security or privacy report.
       required: true

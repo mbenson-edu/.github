@@ -7,9 +7,11 @@ This repository defines professional practices for a teaching-focused computing 
 - Follow `ACCESSIBILITY.md` and `docs/standards/accessibility.md`. Use descriptive links, meaningful alternative text, accessible examples, and verified authoritative sources. Preserve keyboard access and other accessibility features where applicable. Report untested areas; do not claim WCAG conformance without evidence.
 - Distinguish mandatory requirements from recommended practices.
 - Respect the current license; flag uncertain ownership or reuse rights.
-- Never expose student data, confidential course material, or credentials.
+- Follow `docs/standards/security.md` and `docs/standards/privacy.md`. Never expose student data, confidential course material, or credentials; use synthetic data.
+- Verify package names, provenance, versions, and licenses before adding dependencies. Review generated code for input validation, authorization, safe errors, and secure defaults.
 - For educational examples, match the intended learner level and encourage independent reasoning rather than supplying active assessment solutions.
-- For workflows, prefer read-only permissions, pinned action commits, and reproducible checks. Avoid unsafe handling of untrusted pull request content.
+- For workflows, use least privilege, verified full-length action commit SHAs, and reproducible checks. Do not execute untrusted pull request code in privileged contexts or interpolate untrusted inputs into shell scripts.
+- Report suspected vulnerabilities through private channels. Do not publish sensitive reproduction details or change security settings without explicit authorization.
 - Validate Markdown, links, and YAML as applicable; report checks not run.
 - Do not invent facts about the maintainer, students, institutions, or projects.
 

@@ -1,0 +1,4 @@
+# Personal repository maintainer. Ownership is not independent peer review.
+# Adapt this file for each repository; it is not inherited.
+* @mbenson-edu
+/.github/CODEOWNERS @mbenson-edu

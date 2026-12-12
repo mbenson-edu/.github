@@ -4,12 +4,12 @@ Model sound software engineering practices while matching the complexity of the 
 
 ## Development process
 
-1. **Understand:** identify the problem, users, requirements, and constraints.
-2. **Design:** plan the simplest viable solution and relevant test cases.
+1. **Understand:** identify the problem, users, requirements, constraints, and security and privacy needs.
+2. **Design:** plan the simplest viable solution, identify trust boundaries and misuse cases where applicable, and define relevant test cases.
 3. **Implement:** make small, readable changes using appropriate conventions.
 4. **Verify:** test expected behavior, boundaries, invalid input, and failures.
 5. **Review:** assess correctness, maintainability, security, and accessibility.
-6. **Maintain:** document decisions, fix defects, and update dependencies.
+6. **Maintain:** document decisions, fix defects, monitor security alerts, and update dependencies.
 
 Iterate as new information becomes available. For instructional work, use concepts consistent with the learning objectives; do not introduce advanced patterns only to shorten a beginner's solution.
 
@@ -21,6 +21,8 @@ Iterate as new information becomes available. For instructional work, use concep
 - Keep secrets outside version control; use trusted dependencies and supported runtime versions. Document environment setup and pin dependencies as appropriate.
 - Write deterministic tests where practical; test behavior rather than merely achieving a coverage percentage. Use automation to detect regressions.
 - Review changes using version control and record important trade-offs.
+
+Apply the [security standard](security.md) and [privacy standard](privacy.md) throughout the lifecycle. Match security testing to risk and learner readiness; verify dependency changes and AI-generated code before acceptance.
 
 ## Definition of done
 

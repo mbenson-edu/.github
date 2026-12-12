@@ -16,6 +16,17 @@ Desktop.ini
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+.netrc
+.npmrc.local
+.pypirc
+credentials.json
+secrets.local.*
 
 # Generated files and caches
 node_modules/
@@ -34,3 +45,4 @@ _site/
 .jekyll-cache/
 lychee/
 *.log
+results.sarif
