@@ -1,0 +1,35 @@
+# Contributing
+
+Constructive contributions from educators, students, and computing professionals are welcome. Small, well-explained improvements are preferred over broad changes without a clear purpose.
+
+## Before contributing
+
+- Read the target repository's README, license, and local instructions.
+- Search existing issues and pull requests to avoid duplication.
+- Open an issue before substantial changes to scope, learning objectives, assessment behavior, dependencies, or public interfaces.
+- Follow the [code of conduct](https://github.com/mbenson-edu/.github/blob/main/CODE_OF_CONDUCT.md).
+- For graded coursework, follow your instructor's submission and AI-use rules. Do not contribute active assignment solutions to public course repositories.
+
+## Development workflow
+
+1. Fork the repository if you do not have write access.
+2. Create a focused branch from the current default branch.
+3. Make the smallest coherent change that addresses the problem.
+4. Run the relevant tests, linting, and documentation checks.
+5. Review the diff for accuracy, privacy, accessibility, and licensing.
+6. Commit with a clear message and open a pull request describing the change, rationale, verification, and any remaining limitations.
+7. Respond to review comments and update the change as needed.
+
+Use descriptive branch names, such as `docs/improve-setup` or `fix/input-validation`. Prefer imperative commit subjects, such as `docs: clarify setup instructions`. Separate unrelated changes.
+
+## Contribution quality
+
+Code should be readable, maintainable, tested, and appropriate for its intended learning level. Documentation should be concise, accessible, and verifiable. Explain why a change is needed, not only what changed. Include relevant references and acknowledge borrowed material. For AI-assisted contributions, disclose material assistance and verify the resulting work yourself.
+
+Do not include credentials, private student data, restricted assessment materials, or proprietary institutional content. Use synthetic examples. Follow the [professional standards](https://github.com/mbenson-edu/.github/tree/main/docs/standards) for details.
+
+## Licensing and review
+
+By submitting a contribution, you confirm that you have the right to submit it under the target repository's applicable license and have identified any third-party material or different terms. If licensing is unclear, discuss it before submitting. A contribution does not imply that it will be accepted.
+
+The maintainer reviews contributions as time permits. Automated checks support review but do not replace judgment. No response-time or maintenance commitment is implied unless a repository explicitly provides one.

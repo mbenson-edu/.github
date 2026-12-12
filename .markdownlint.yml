@@ -1,0 +1,11 @@
+# Keep structural checks enabled; prose wraps at a preferred, not fixed, width.
+default: true
+MD013: false
+MD024:
+  siblings_only: true
+MD033: false
+MD041: true
+MD046:
+  style: fenced
+MD048:
+  style: backtick

@@ -1,0 +1,43 @@
+name: Documentation issue
+description: Report unclear, inaccurate, outdated, or inaccessible documentation.
+title: '[Docs]: '
+body:
+- type: markdown
+  attributes:
+    value: Do not include credentials, student records, private course content, or active assignment solutions.
+      Use sanitized or synthetic examples. For security vulnerabilities, follow the security policy instead.
+- type: input
+  id: location
+  attributes:
+    label: Location
+    description: Provide the file path, page URL, or section heading.
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: Documentation problem
+    description: Explain what is inaccurate, unclear, inaccessible, or missing.
+  validations:
+    required: true
+- type: textarea
+  id: suggestion
+  attributes:
+    label: Suggested correction
+    description: Describe the expected information or a proposed improvement.
+  validations:
+    required: false
+- type: textarea
+  id: evidence
+  attributes:
+    label: Supporting information
+    description: Include references, version details, or sanitized examples.
+  validations:
+    required: false
+- type: checkboxes
+  id: review
+  attributes:
+    label: Before submitting
+    options:
+    - label: I searched existing issues and removed sensitive or restricted information.
+      required: true

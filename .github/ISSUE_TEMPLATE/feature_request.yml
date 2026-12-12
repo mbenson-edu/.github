@@ -1,0 +1,50 @@
+name: Feature request
+description: Suggest a focused improvement to a project or educational resource.
+title: '[Feature]: '
+body:
+- type: markdown
+  attributes:
+    value: Do not include credentials, student records, private course content, or active assignment solutions.
+      Use sanitized or synthetic examples. For security vulnerabilities, follow the security policy instead.
+- type: textarea
+  id: need
+  attributes:
+    label: Problem or opportunity
+    description: What need does this change address, and who benefits?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed improvement
+    description: Describe the desired change and its expected behavior.
+  validations:
+    required: true
+- type: textarea
+  id: criteria
+  attributes:
+    label: Success criteria
+    description: How would we know the improvement works?
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives and trade-offs
+    description: Describe other approaches, costs, or limitations.
+  validations:
+    required: false
+- type: textarea
+  id: learning
+  attributes:
+    label: Learning and accessibility impact
+    description: Describe potential educational or accessibility effects.
+  validations:
+    required: false
+- type: checkboxes
+  id: review
+  attributes:
+    label: Before submitting
+    options:
+    - label: I searched existing issues and removed sensitive or restricted information.
+      required: true

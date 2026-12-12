@@ -1,0 +1,62 @@
+# Community health and repository standards
+
+This repository defines the default community health files and recommended working practices for the personal GitHub account [`mbenson-edu`](https://github.com/mbenson-edu).
+
+My focus is computing education: effective teaching, accessible learning, practical software engineering, responsible AI use, and student success. These materials show how I apply those principles to the design, development, and maintenance of professional and educational repositories.
+
+## Community health
+
+- [Code of conduct](CODE_OF_CONDUCT.md): expectations for participation.
+- [Contributing](CONTRIBUTING.md): how to propose and review changes.
+- [Security](SECURITY.md): responsible vulnerability reporting.
+- [Support](SUPPORT.md): where to obtain project or course assistance.
+
+## Professional standards
+
+| Standard | Focus |
+| --- | --- |
+| [Accessibility](docs/standards/accessibility.md) | Inclusive, usable learning materials |
+| [Academic integrity](docs/standards/academic-integrity.md) | Honest work, attribution, and student privacy |
+| [Responsible AI](docs/standards/responsible-ai.md) | Human oversight and learning-centered assistance |
+| [Documentation](docs/standards/documentation.md) | Clear, accurate, maintainable communication |
+| [Repository standards](docs/standards/repository-standards.md) | Consistent project organization and governance |
+| [Software development](docs/standards/software-development.md) | Incremental development, testing, and security |
+| [Licensing](docs/standards/licensing.md) | Ethical reuse and intellectual property |
+
+## Reusable resources
+
+- [README template](docs/templates/README.md)
+- [AI agent instructions template](docs/templates/AGENTS.md)
+- [Agent instructions for this repository](AGENTS.md)
+- [Copilot instructions for this repository](.github/copilot-instructions.md)
+- [Issue forms](.github/ISSUE_TEMPLATE)
+- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
+- [Documentation quality workflows](.github/workflows)
+
+## Scope and inheritance
+
+GitHub can use supported community health files and issue and pull request templates from this public `.github` repository when an eligible repository has no overriding local configuration. See GitHub's [default community health files documentation](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file). The standards are my personal baseline, not institutional policy.
+
+Workflows, editor settings, licenses, and AI instructions are not automatically inherited. Copy or adapt them explicitly where appropriate. A repository's own requirements and license govern that repository. These standards do not supersede course instructions, employer policies, or applicable law.
+
+## Quality assurance
+
+The workflows lint Markdown and check local links on pushes and pull requests. External link checking runs on a schedule or by manual request. Passing these checks is not proof of accessibility, technical accuracy, or instructional effectiveness; human review remains necessary.
+
+To lint locally with Node.js installed, run:
+
+```sh
+npx --yes markdownlint-cli2 "**/*.md" ".github/**/*.md"
+```
+
+For local link checks, install [Lychee](https://lychee.cli.rs/) and run:
+
+```sh
+lychee --offline --hidden --no-progress './**/*.md'
+```
+
+## License and attribution
+
+Unless otherwise indicated, original materials in this repository are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Noncommercial educational reuse is encouraged. Credit the original source, identify changes, and license shared adaptations under the same or a compatible license. See [LICENSE](LICENSE) and the [licensing standard](docs/standards/licensing.md).
+
+This is a personal professional repository. References to institutions, products, or standards do not imply endorsement or institutional ownership.

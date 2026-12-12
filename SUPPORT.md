@@ -1,0 +1,25 @@
+# Support
+
+These repositories contain personal professional projects, educational resources, and examples of computing practices. They are not an official institutional help desk or a substitute for course support.
+
+## Where to ask
+
+| Need | Appropriate channel |
+| --- | --- |
+| Understand or use a project | Read the target repository's README and documentation. |
+| Report a reproducible defect | Open a bug report in the affected repository. |
+| Suggest an improvement | Open a feature or documentation issue. |
+| Ask a general project question | Use Discussions if enabled, or request guidance in an issue. |
+| Report a security concern | Follow the [security policy](https://github.com/mbenson-edu/.github/blob/main/SECURITY.md). |
+| Request permission beyond the license | Use an available private maintainer contact. |
+| Seek help with graded coursework | Use your instructor or institution's academic support services. |
+
+## Requesting project assistance
+
+Describe what you are trying to accomplish, the repository and version, your environment, what you have tried, and the result you expected. Include only relevant, sanitized error messages or minimal examples. Search for existing answers first.
+
+If you are a student, never post grades, identification numbers, private course materials, or active assignment solutions. For course-specific support, follow the communication channels specified by your instructor.
+
+## Availability
+
+The maintainer provides support on a best-effort basis. There is no guaranteed response time, service availability, or individualized tutoring commitment. For professional inquiries, use the contact information available on the [GitHub profile](https://github.com/mbenson-edu).
