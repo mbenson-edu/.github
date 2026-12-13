@@ -31,6 +31,7 @@ My focus is computing education: effective teaching, accessible learning, practi
 - [README template](docs/templates/README.md)
 - [AI agent instructions template](docs/templates/AGENTS.md)
 - [Security policy template](docs/templates/SECURITY.md)
+- [Citation metadata template](docs/templates/CITATION.cff)
 - [Agent instructions for this repository](AGENTS.md)
 - [Copilot instructions for this repository](.github/copilot-instructions.md)
 - [Educational community template adoption guide](docs/templates/github-community-templates.md): working examples for student and faculty participation.
