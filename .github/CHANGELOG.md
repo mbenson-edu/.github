@@ -15,8 +15,12 @@ Notable changes to this repository are recorded here using the categories descri
 ### Changed
 
 - **Code ownership:** Clarified repository-specific ownership and independent review limitations. **Impact:** Solo maintenance does not imply independent approval. **Action required:** None. ([427e19a](https://github.com/mbenson-edu/.github/commit/427e19a))
-- **Link checks:** Split internal and external link validation into dedicated workflows. **Impact:** Separate schedules, reports and status checks replace the combined workflow. **Action required:** Retire the old workflow when the replacements are verified and update any required check names.
+- **Link checks:** Split internal and external link validation into dedicated workflows. **Impact:** Separate schedules, reports and status checks replace the combined workflow. **Action required:** None for this repository; use the dedicated workflow names when configuring required checks.
 - **Changelog:** Replaced sample entries in the live changelog with actual history and the current unreleased changes. **Impact:** Readers can distinguish changes from template examples. **Action required:** Record future notable changes here.
+
+### Removed
+
+- **Legacy link check:** Removed the redundant combined `link-check.yml` workflow in favor of the dedicated internal and external link workflows. **Impact:** Eliminates duplicate validation and obsolete Lychee settings. **Action required:** Update any external references to the retired workflow.
 
 ### Security
 
