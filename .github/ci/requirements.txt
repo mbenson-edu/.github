@@ -1,4 +1,4 @@
 # CI parser dependencies; pin direct and transitive versions.
-PyYAML==6.0.4
+PyYAML==6.0.5
 markdown-it-py==4.3.0
 mdurl==0.1.2
