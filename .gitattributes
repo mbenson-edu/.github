@@ -1,0 +1,21 @@
+# For downstream repositories, review the appropriate language-, framework-,
+# and tool-specific templates from the community's .gitattributes collection.
+# Add applicable attributes while retaining common defaults and customizing
+# rules as needed.
+#
+# For educational repositories, plain-text files intended for submission to
+# Turnitin, either directly or through a learning management system (LMS),
+# should use CRLF line endings to promote submission and processing compatibility.
+# This includes applicable source code, database queries, markup, documentation,
+# and text-based data files. Apply these attributes using `text eol=crlf`.
+#
+# Retain LF line endings for files that require them for execution or compatibility
+# with development tools, such as Unix shell scripts and configuration files.
+# Ensure corresponding .editorconfig settings are consistent with these attributes.
+#
+# Reference: https://git-scm.com/docs/gitattributes
+# Template collection: https://github.com/gitattributes/gitattributes
+# Educational example: https://github.com/GC-STEM/crs000/blob/main/.gitattributes
+#
+# Note: The template collection is MIT-licensed. Retain the original copyright
+# and license notice when incorporating substantial portions of its templates.

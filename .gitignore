@@ -1,3 +1,10 @@
+# For downstream repositories, select the appropriate language-, framework-,
+# and tool-specific templates from GitHub's .gitignore collection.
+# Merge the applicable rules into this file and customize them as needed.
+#
+# Source: https://github.com/github/gitignore
+# SPDX-License-Identifier: CC0-1.0
+
 # Operating system and editor files
 .DS_Store
 Thumbs.db

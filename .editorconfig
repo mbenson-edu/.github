@@ -1,3 +1,11 @@
+# For downstream repositories, select the appropriate language- or
+# framework-specific templates from the EditorConfig community collection.
+# Merge the applicable settings into this file, retaining common defaults
+# and customizing language-specific overrides as needed.
+#
+# Source: https://github.com/vinibrsl/editorconfig-templates
+# SPDX-License-Identifier: CC0-1.0
+
 root = true
 
 [*]
